@@ -1,2 +1,1 @@
-# git-demo
-我的第一个git练习仓库
+# git练习 
